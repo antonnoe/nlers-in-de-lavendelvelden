@@ -20,7 +20,7 @@ Next.js, React en react-dom (allemaal op "latest"), scripts dev, build en start.
 
 ## Externe diensten en namen van omgevingsvariabelen
 - Vercel (hosting)
-- Google Fonts (via CSS-import)
+- Lettertypen zelf gehost (public/fonts, @font-face bovenin app/globals.css)
 - Omgevingsvariabele: NEXT_PUBLIC_SITE_URL (optioneel)
 - Geen API-sleutels nodig.
 
